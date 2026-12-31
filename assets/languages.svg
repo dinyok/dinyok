@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="263" viewBox="0 0 348 263" role="img" aria-labelledby="title desc">
+  <title id="title">Code by language across all 25 repositories</title>
+  <desc id="desc">Share of bytes as of 31 Dec 2026. Dart 38.16%, CSS 15.37%, TypeScript 14.50%, Vue 12.14%, JavaScript 7.63%, HTML 5.12%, PHP 1.77%, Other 5.31%.</desc>
+  <style>
+    text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:13px;fill:#173345}
+    .panel {fill:#f6fafb;stroke:#d9e5e7}
+    .line {stroke:#d9e5e7}
+    .accent {fill:#096c6d;font-weight:650}
+    .title {font-size:19px;letter-spacing:-.45px}
+    .note {font-size:12px;fill:#516978}
+    .num {font-variant-numeric:tabular-nums;font-size:12px;font-weight:550}
+    @media (prefers-color-scheme:dark) {
+      text {fill:#e6f2f4}
+      .panel {fill:#101e2b;stroke:#233e4e}
+      .line {stroke:#233e4e}
+      .accent {fill:#65ded0}
+      .note {fill:#a6bcc9}
+    }
+  </style>
+  <defs><clipPath id="bar"><rect x="21" y="56" width="306" height="11" rx="5.5"/></clipPath></defs>
+  <rect class="panel" x=".5" y=".5" width="347" height="262" rx="14"/>
+  <text class="accent title" x="21" y="36">Code by language</text>
+  <text class="note" x="327" y="35" text-anchor="end">All 25 repos</text>
+  <g clip-path="url(#bar)">
+    <rect x="21.000" y="56" width="116.772" height="11" fill="#00B4AB"/>
+    <rect x="137.772" y="56" width="47.041" height="11" fill="#663399"/>
+    <rect x="184.812" y="56" width="44.360" height="11" fill="#3178c6"/>
+    <rect x="229.172" y="56" width="37.152" height="11" fill="#41b883"/>
+    <rect x="266.324" y="56" width="23.334" height="11" fill="#f1e05a"/>
+    <rect x="289.659" y="56" width="15.674" height="11" fill="#e34c26"/>
+    <rect x="305.333" y="56" width="5.425" height="11" fill="#4F5D95"/>
+    <rect x="310.758" y="56" width="16.242" height="11" fill="#889dac"/>
+  </g>
+  <circle cx="25.5" cy="92.5" r="4.5" fill="#00B4AB"/>
+  <text x="37" y="97">Dart</text>
+  <text x="163" y="97" class="num" text-anchor="end">38.16%</text>
+  <circle cx="25.5" cy="124.5" r="4.5" fill="#663399"/>
+  <text x="37" y="129">CSS</text>
+  <text x="163" y="129" class="num" text-anchor="end">15.37%</text>
+  <circle cx="25.5" cy="156.5" r="4.5" fill="#3178c6"/>
+  <text x="37" y="161">TypeScript</text>
+  <text x="163" y="161" class="num" text-anchor="end">14.50%</text>
+  <circle cx="25.5" cy="188.5" r="4.5" fill="#41b883"/>
+  <text x="37" y="193">Vue</text>
+  <text x="163" y="193" class="num" text-anchor="end">12.14%</text>
+  <circle cx="189.5" cy="92.5" r="4.5" fill="#f1e05a"/>
+  <text x="201" y="97">JavaScript</text>
+  <text x="327" y="97" class="num" text-anchor="end">7.63%</text>
+  <circle cx="189.5" cy="124.5" r="4.5" fill="#e34c26"/>
+  <text x="201" y="129">HTML</text>
+  <text x="327" y="129" class="num" text-anchor="end">5.12%</text>
+  <circle cx="189.5" cy="156.5" r="4.5" fill="#4F5D95"/>
+  <text x="201" y="161">PHP</text>
+  <text x="327" y="161" class="num" text-anchor="end">1.77%</text>
+  <circle cx="189.5" cy="188.5" r="4.5" fill="#889dac"/>
+  <text x="201" y="193">Other</text>
+  <text x="327" y="193" class="num" text-anchor="end">5.31%</text>
+  <path class="line" d="M21 214.5H327"/>
+  <text x="21" y="243" class="accent">All 21 languages ↗</text>
+  <text x="327" y="243" text-anchor="end" class="note">31 Dec 2026</text>
+</svg>

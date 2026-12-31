@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="name scene">
+  <title id="name">Hi, I’m Dimas. Full-stack developer from Indonesia.</title>
+  <desc id="scene">Sunrise over a village, terraced fields and two volcanic peaks in Java.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="900" height="210" rx="16"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#122a46"/>
+      <stop offset=".32" stop-color="#386783"/>
+      <stop offset=".58" stop-color="#ed9d81"/>
+      <stop offset=".76" stop-color="#ffdd97"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0b2033"/>
+      <stop offset=".3" stop-color="#0b2438" stop-opacity=".99"/>
+      <stop offset=".44" stop-color="#0b283b" stop-opacity=".94"/>
+      <stop offset=".56" stop-color="#0c2a40" stop-opacity=".56"/>
+      <stop offset=".74" stop-color="#122a46" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffecac"/>
+      <stop offset=".28" stop-color="#ffbd82" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#ff9373" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="far" x2=".2" y2="1">
+      <stop stop-color="#3a5069"/><stop offset="1" stop-color="#b47a74"/>
+    </linearGradient>
+    <linearGradient id="slope" x2=".15" y2="1">
+      <stop stop-color="#163c56"/><stop offset=".92" stop-color="#39727a"/>
+    </linearGradient>
+    <linearGradient id="water">
+      <stop stop-color="#305c70"/><stop offset=".38" stop-color="#5b9394"/>
+      <stop offset=".62" stop-color="#ffc288"/><stop offset=".75" stop-color="#85aa9a"/>
+      <stop offset="1" stop-color="#225c6a"/>
+    </linearGradient>
+    <path id="star" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/>
+    <g id="hut">
+      <path fill="#173442" d="M-11 1V-8H9V1Z"/>
+      <path fill="#426360" d="M-11-8H-3V0H-11Z"/>
+      <path fill="#142f3b" d="M-15-7-7-15H6L14-7Z"/>
+      <path fill="#c58259" d="M-15-7-7-15 0-7Z"/>
+      <path fill="#ffd088" d="M-9-6H-6V-3H-9ZM0-6H3V-3H0ZM5-6H7V-3H5Z"/>
+    </g>
+    <g id="palm" fill="#0b2c35">
+      <path d="M-3 0Q7-35 1-73L3-75Q10-37 2 0Z"/>
+      <path d="M2-73Q-15-95-33-77L-20-81-22-78-12-79-14-77Z
+               M2-73Q-22-83-32-60L-22-68-22-65-13-71-14-68Z
+               M2-73Q-19-72-18-52L-12-62-11-58-6-67-6-64Z
+               M2-73Q2-91-16-94L-10-89-13-89-5-83-8-84Z
+               M2-73Q-1-93 18-97L10-89 14-91 7-83 11-85Z
+               M2-73Q18-94 37-74L26-78 27-75 17-78 20-75Z
+               M2-73Q25-80 32-55L22-65 23-61 15-69 17-65Z
+               M2-73Q20-65 13-48L10-58 9-54 6-65 5-61Z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="210" fill="url(#sky)"/>
+    <ellipse cx="684" cy="112" rx="222" ry="135" fill="url(#glow)"/>
+    <circle cx="684" cy="101" r="30" fill="#fff3bc"/>
+    <g fill="#ffdcac" opacity=".65">
+      <path d="M581 67Q596 63 606 64Q615 57 629 63L650 65ZM700 85Q716 83 731 83Q741 75 753 79Q776 77 788 83ZM757 49Q776 47 780 44Q791 41 800 46L831 48Z"/>
+      <path d="M557 95H665L641 97H595ZM690 103H810L727 106ZM632 109H689L665 111Z"/>
+    </g>
+    <path fill="url(#far)" d="M354 137 436 92 464 96 497 85 530 92 555 78 575 81 610 98 640 104 657 115 681 120 708 108 721 100 734 102 760 89 815 114 900 69V171H354Z"/>
+    <path fill="url(#slope)" d="M308 145 415 119 477 91 500 76 527 55 537 58 548 55 567 75 579 82 589 91 625 111 641 116 666 129 720 144H308Z"/>
+    <path fill="#ed9c70" opacity=".71" d="M526 55 537 58 548 55 567 75 579 82 589 91 625 111 603 102 573 86 554 70 562 82 549 69 546 63 542 65 541 61 531 61Z"/>
+    <path fill="#28596a" d="M690 142 746 116 781 89 800 68 809 67 833 89 858 97 900 104V164Z"/>
+    <path fill="#e09672" opacity=".85" d="M715 131 746 116 781 89 800 68 809 67 802 71 791 86 794 78 768 105Z"/>
+    <path fill="#ffdfa7" opacity=".32" d="M494 110Q536 106 545 106Q563 97 591 106L618 108ZM552 125 722 128 646 132ZM706 118Q730 115 741 117Q760 111 777 116L815 118Z"/>
+    <path fill="#215765" d="M300 150 410 112 441 109 467 116 516 112 561 126 602 134 635 136 660 144 722 136 744 128 766 127 812 113 867 123 900 112V164H300Z"/>
+    <path fill="url(#water)" d="M343 144H900V210H343Z"/>
+    <g fill="#ffdfa2" opacity=".75">
+      <path d="M632 145H734L675 147ZM651 149H711L688 151ZM669 154H724L695 156ZM657 159H694L662 160ZM640 166H688L673 168ZM615 182H679L632 184Z"/>
+    </g>
+    <path fill="#134652" d="M290 128Q397 120 468 136Q577 124 646 149Q618 154 530 154L490 172H290ZM900 123Q816 119 739 143L704 150Q786 149 900 155Z"/>
+    <g fill="#e3af69">
+      <circle cx="598" cy="144" r="1.5"/><circle cx="604" cy="145" r="1"/><circle cx="623" cy="146" r="1"/><circle cx="743" cy="144" r="1.2"/><circle cx="750" cy="142" r="1"/>
+    </g>
+    <use xlink:href="#hut" transform="translate(795 145) scale(.77)"/>
+    <use xlink:href="#hut" transform="translate(820 144) scale(.98)"/>
+    <use xlink:href="#hut" transform="translate(773 146) scale(.44)"/>
+    <use xlink:href="#palm" transform="translate(837 148) scale(-.54 .54)"/>
+    <use xlink:href="#palm" transform="translate(758 147) scale(.34)"/>
+    <path fill="#17605d" d="M350 149Q476 130 609 154Q626 160 523 163Q683 162 672 170Q662 178 538 180Q671 179 635 194L558 210H350ZM900 143Q788 147 729 160Q697 168 778 171Q652 174 704 189L812 210H900Z"/>
+    <path fill="#439282" d="M368 150Q492 133 609 154Q626 160 523 163Q662 155 520 149L380 154ZM477 165Q617 158 665 167Q710 178 535 180Q647 175 656 170Q650 164 477 165ZM900 149Q724 155 732 164Q734 168 800 171Q690 169 729 160Q798 145 900 143Z"/>
+    <path fill="#9dc28e" d="M561 162Q663 161 672 170Q662 164 561 162ZM532 180Q663 180 634 192Q643 182 532 180ZM712 177Q691 183 716 189Q680 182 712 177ZM719 164Q739 155 791 153Q744 158 719 164Z"/>
+    <path fill="#103e46" d="M327 144Q475 149 513 176Q553 183 599 192Q630 199 542 210H327ZM900 156Q844 152 801 166Q760 179 729 178Q709 187 792 195L718 210H900Z"/>
+    <use xlink:href="#palm" transform="translate(861 177) rotate(-6) scale(1.22)"/>
+    <use xlink:href="#palm" transform="translate(875 183) rotate(11) scale(.88)"/>
+    <path fill="#092731" d="M900 140Q891 154 884 154L888 148 869 163 868 153 851 170Q839 162 832 171Q811 167 796 180Q781 175 760 187Q779 181 792 189Q822 183 842 190L790 199 756 210H900Z"/>
+    <path fill="#0b2c39" d="M0 134 230 139 317 133Q397 129 455 166Q497 160 520 186Q559 185 606 210H0Z"/>
+    <rect width="900" height="210" fill="url(#shade)"/>
+    <g fill="none" stroke="#1a4250" stroke-width="1.8" stroke-linecap="round">
+      <path d="M678 47q6 0 9 5 3-7 10-8M705 36q4 0 7 3 2-5 7-5M722 57q4-1 7 2 1-4 5-5"/>
+    </g>
+    <g fill="#a5dcd7">
+      <use xlink:href="#star" x="330" y="34"/>
+      <use xlink:href="#star" x="443" y="60"/>
+      <use xlink:href="#star" x="567" y="22"/>
+      <circle cx="146" cy="37" r="1.3"/><circle cx="186" cy="24" r=".8"/>
+      <circle cx="361" cy="53" r=".9"/><circle cx="383" cy="22" r="1.2"/>
+      <circle cx="484" cy="27" r="1.1"/><circle cx="519" cy="47" r=".8"/>
+      <circle cx="423" cy="118" r="1.15"/><circle cx="52" cy="29" r="1"/>
+      <circle cx="605" cy="40" r="1.2"/><circle cx="830" cy="21" r="1.2"/>
+    </g>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <text x="42" y="102" fill="#f6fafb" font-size="60" font-weight="700" letter-spacing="-1.6" word-spacing="1.8">Hi, I’m Dimas<tspan fill="#62dfc9">.</tspan></text>
+      <text x="45" y="143" fill="#c4e6eb" font-size="22" font-weight="450">Full-stack developer from Indonesia</text>
+    </g>
+  </g>
+</svg>

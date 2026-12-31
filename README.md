@@ -1,16 +1,22 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face%20with%20Hearts.png" alt="Smiling Face with Hearts" width="25" height="25" />, I'm Dimas</h1>
-<h3 align="center">A passionate fullstack developer from Indonesia</h3>
-
-<h3 align="center">Connect with me:</h3>
 <p align="center">
-  <a href="https://instagram.com/dimas.ferdinand.n" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dimas.ferdinand.n" height="30" width="40" /></a>
+  <img src="./assets/java.svg" width="100%" alt="Hi, I’m Dimas. Full-stack developer from Indonesia." />
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/dinyok/Kasir" title="A Flutter point-of-sale project">Kasir</a> &nbsp;·&nbsp;
+  <a href="https://github.com/dinyok/portfolio" title="My React portfolio">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/dimas.ferdinand.n">Instagram</a>
+</p>
 
-<h3 align="center">Statistics</h3>
+<p align="center">
+  <img src="./assets/stack-apps.svg" alt="Flutter, Dart, Firebase, Vue.js and Laravel" />
+  <img src="./assets/stack-services.svg" alt="PHP, C#, .NET, MySQL and SQL Server" />
+</p>
 
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=dinyok&show_icons=true&theme=dark&locale=en&layout=compact" alt="dinyok" /></p>
-
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dinyok&theme=dark" alt="dinyok" /></p>
+<p align="center">
+  <a href="https://github.com/dinyok#js-contribution-activity-description"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dinyok&amp;timezone=Asia%2FJakarta&amp;card_width=482&amp;card_height=263&amp;border_radius=14&amp;background=101e2b&amp;border=233e4e&amp;stroke=233e4e&amp;ring=53cfc2&amp;fire=ffab70&amp;currStreakNum=e6f2f4&amp;sideNums=e6f2f4&amp;currStreakLabel=65ded0&amp;sideLabels=e6f2f4&amp;dates=a6bcc9&amp;date_format=j%20M%5B%20%E2%80%99y%5D&amp;disable_animations=true" />
+    <img src="https://streak-stats.demolab.com/?user=dinyok&amp;timezone=Asia%2FJakarta&amp;card_width=482&amp;card_height=263&amp;border_radius=14&amp;background=f6fafb&amp;border=d9e5e7&amp;stroke=d9e5e7&amp;ring=0f8a80&amp;fire=df6a3b&amp;currStreakNum=173345&amp;sideNums=173345&amp;currStreakLabel=096c6d&amp;sideLabels=173345&amp;dates=516978&amp;date_format=j%20M%5B%20%E2%80%99y%5D&amp;disable_animations=true" alt="GitHub contributions, current streak and longest streak" /></picture></a>
+  &nbsp;
+  <a href="./LANGUAGES.md"><img src="./assets/languages.svg" alt="See all languages across my repositories, including private repositories and forks." /></a>
+</p>
